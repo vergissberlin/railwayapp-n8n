@@ -2,7 +2,7 @@ ARG VERSION=3.5.3
 
 # n8nio/n8n ships as a Docker Hardened Image without a package manager, so su-exec (needed to
 # drop privileges after the runtime chown below) has to come from a regular Alpine build stage.
-FROM alpine:3.24 AS su-exec
+FROM alpine:3.25 AS su-exec
 RUN apk add --no-cache su-exec
 
 FROM n8nio/n8n:${VERSION}
