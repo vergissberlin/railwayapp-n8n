@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.9](https://github.com/vergissberlin/railwayapp-n8n/compare/v0.1.8...v0.1.9) (2026-12-28)
+
+
+### Chores
+
+* **deps:** update n8nio/n8n docker tag to v3.8.2 ([#28](https://github.com/vergissberlin/railwayapp-n8n/issues/28)) ([ee40acc](https://github.com/vergissberlin/railwayapp-n8n/commit/ee40acc2db068077cb20c3374681d91607d8f7b6))
+
 ## [0.1.8](https://github.com/vergissberlin/railwayapp-n8n/compare/v0.1.7...v0.1.8) (2026-12-14)
 
 
