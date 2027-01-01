@@ -2,5 +2,32 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Track stable n8n GitHub releases only (the n8nio/n8n Docker tags include pre-releases/beta).",
+      "managerFilePatterns": [
+        "/(^|/)Dockerfile$/"
+      ],
+      "matchStrings": [
+        "ARG VERSION=(?<currentValue>\\S+)"
+      ],
+      "datasourceTemplate": "github-releases",
+      "depNameTemplate": "n8n-io/n8n",
+      "extractVersionTemplate": "^n8n@(?<version>.+)$"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Docker tags of n8nio/n8n don't distinguish beta from stable; handled by the custom manager above.",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "n8nio/n8n"
+      ],
+      "enabled": false
+    }
   ]
 }
