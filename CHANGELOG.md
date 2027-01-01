@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10](https://github.com/vergissberlin/railwayapp-n8n/compare/v0.1.9...v0.1.10) (2027-01-01)
+
+
+### Chores
+
+* **renovate:** follow stable n8n releases only ([#31](https://github.com/vergissberlin/railwayapp-n8n/issues/31)) ([44d9e92](https://github.com/vergissberlin/railwayapp-n8n/commit/44d9e924bad507d68624d3994f2b6a18f2d63c1d))
+
 ## [0.1.9](https://github.com/vergissberlin/railwayapp-n8n/compare/v0.1.8...v0.1.9) (2026-12-28)
 
 
